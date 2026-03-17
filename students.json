@@ -1,0 +1,8 @@
+{"_id":{"$oid":"68999382e19c05726846b799"},"name":"Abc","age":23,"email":"abc@gmail.com","semester":"HDSE-I"}
+{"_id":{"$oid":"68999382e19c05726846b79a"},"name":"Ali","age":24,"email":"ali@gmail.com","semester":"HDSE-I"}
+{"_id":{"$oid":"68999382e19c05726846b79b"},"name":"Hamza","age":25,"email":"hamza@gmail.com","semester":"DISM"}
+{"_id":{"$oid":"68999382e19c05726846b79c"},"name":"Usama","age":25,"email":"usama@gmail.com","semester":"HDSE-II"}
+{"_id":{"$oid":"68999382e19c05726846b79d"},"name":"Daniyal","age":23,"email":"daniyal@gmail.com","semester":"HDSE-I"}
+{"_id":{"$oid":"68999382e19c05726846b79e"},"name":"Abc","age":18,"email":"abc123@gmail.com","semester":"HDSE-I"}
+{"_id":{"$oid":"689998dbe19c05726846b79f"},"name":"Ebad","age":23,"email":"ebad@gmail.com"}
+{"_id":{"$oid":"689c33913131f8f48c46b799"},"name":"Zaid Ullah","age":23,"semester":"CPISM"}
